@@ -1,0 +1,17 @@
+Reports/
+Logs/
+.env
+.env.*
+*.key
+*.pem
+*.pfx
+*.log
+*.local.json
+credentials.json
+secrets.json
+.vscode/
+*.tmp
+*.bak
+Thumbs.db
+.DS_Store
+Screenshots/
